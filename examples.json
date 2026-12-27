@@ -29,32 +29,6 @@
     0,
     "probe",
     [
-      "router-v3",
-      "Cancel a booking",
-      "Confirm a booking",
-      "Cancel my train booking.",
-      "Please call off my train reservation.",
-      "Confirm my train booking.",
-      "AAA"
-    ]
-  ],
-  [
-    0,
-    "probe",
-    [
-      "router-v4",
-      "Cancel a booking",
-      "Confirm a booking",
-      "Cancel my train booking.",
-      "Please call off my train reservation.",
-      "Confirm my hotel booking in Rome.",
-      "BBA"
-    ]
-  ],
-  [
-    0,
-    "probe",
-    [
       "router-v5",
       "Cancel a booking",
       "Confirm a booking",
@@ -62,19 +36,6 @@
       "Please call off my train reservation.",
       "Cancel my train reservation.",
       "BBB"
-    ]
-  ],
-  [
-    0,
-    "probe",
-    [
-      "router-v6",
-      "Cancel a booking",
-      "Confirm a booking",
-      "Cancel my train booking.",
-      "Please call off my train reservation.",
-      "Confirm my train booking.",
-      "ABA"
     ]
   ]
 ]

@@ -277,3 +277,11 @@ dialog {
 #injected[hidden] {
   display: none !important;
 }
+
+details {
+  margin-top: 20px;
+  color: #bac9dd;
+}
+summary {
+  cursor: pointer;
+}

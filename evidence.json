@@ -1,22 +1,22 @@
 {
   "network": "Stable Studionet",
   "chain": 61999,
-  "sourceSha256": "88d468456f006e96c8d5b48adc3c750f34bac92e7bf3f3caf1b2f319bc9a3869",
+  "sourceSha256": "1436753043effe67dc3569bb6d766c3ea176e4a4fc16e0efc02f70ae28c51d1f",
   "transactions": [
     {
       "method": "deploy",
       "args": [],
-      "actor": "0x7F7BD6f4920F1918B704929c56b3b37Dd29d0CF3",
-      "hash": "0x1ba4594f4d928f681a92ae4bcd182d85238bedf141ed4b8770149e17940470e5",
+      "actor": "0xafc9be8B49A29Eb8411c34410a329923B4277339",
+      "hash": "0xabd9872a0b252b82ea2e5a22c64de84a483d348a7fe1d42942b495ef26ce538c",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "result": 1,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
-        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
       }
     },
     {
@@ -30,17 +30,17 @@
         "Confirm my train booking.",
         "ABB"
       ],
-      "actor": "0x7F7BD6f4920F1918B704929c56b3b37Dd29d0CF3",
-      "hash": "0xf67997b2af14e40cc253baf65ba25708cf4091459962e28ab1c96a893e3c54a1",
+      "actor": "0xafc9be8B49A29Eb8411c34410a329923B4277339",
+      "hash": "0xf2af7fc560965c88f3b3e25429642cf3b7c144106b35489c3a0089baa7577a6c",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "result": 1,
       "votes": {
-        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
-        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
         "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
       }
     },
     {
@@ -54,17 +54,17 @@
         "Confirm my train booking.",
         "AAB"
       ],
-      "actor": "0x633346c8d443ebB8c7C4a25E8672E73e3E22F745",
-      "hash": "0xc2a494aadb0bfab65303b5caffbca21577a157e0aaf36c53eccfc72d9e08518a",
+      "actor": "0xafc9be8B49A29Eb8411c34410a329923B4277339",
+      "hash": "0x82ba39f49e14860d4c5e67fd16db43f9137e95936e399b4ab910d70b6c2e1546",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "result": 1,
       "votes": {
-        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "disagree"
       }
     },
     {
@@ -78,41 +78,41 @@
         "Cancel my train reservation.",
         "BBB"
       ],
-      "actor": "0xEd432F2E19860799CBF4CE59569f57a6d04FCb2E",
-      "hash": "0xc05c2f09a4be3a2794474d6a2a9a65dacc72ca24b7d00d24716b35edc9cf7c98",
+      "actor": "0xafc9be8B49A29Eb8411c34410a329923B4277339",
+      "hash": "0x6f6b1c0710df265597f7455247b42640a976f26810c295fef6ec04dd10454af2",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "result": 1,
       "votes": {
-        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
-        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
       }
     },
     {
-      "hash": "0x6e8dd7f26e5fc832a9fa24fbdf2e67c5c2758915c25aa363fc6585d7c3379aa0",
-      "actor": "0x398F801D6b561E7dEad073635eA67F224bb5Ded0",
+      "hash": "0xd275d55f437f12b59b79b5a61413f57ed039e4cbc778da3a7109cb88eeeca126",
+      "actor": "0x9481D69F57DD7D01F5Cd677c04C47D852e148d82",
       "result": 1,
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
       "votes": {
         "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
         "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
-        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
-        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle"
       },
       "method": "probe",
       "args": [
-        "light-switch",
-        "Turn light on",
-        "Turn light off",
-        "Switch on the kitchen light",
-        "Please illuminate the kitchen",
-        "Switch off the kitchen light",
-        "AAB"
+        "browser-check",
+        "Cancel a booking",
+        "Confirm a booking",
+        "Cancel my train booking.",
+        "Please call off my train reservation.",
+        "Confirm my train booking.",
+        "ABB"
       ]
     }
   ],
@@ -139,7 +139,7 @@
         "faults": [
           1
         ],
-        "author": "0x7f7bd6f4920f1918b704929c56b3b37dd29d0cf3"
+        "author": "0xafc9be8b49a29eb8411c34410a329923b4277339"
       }
     },
     {
@@ -162,7 +162,7 @@
         "edit": "MINIMAL",
         "state": "PASS",
         "faults": [],
-        "author": "0x633346c8d443ebb8c7c4a25e8672e73e3e22f745"
+        "author": "0xafc9be8b49a29eb8411c34410a329923b4277339"
       }
     },
     {
@@ -178,42 +178,43 @@
         },
         "observed": "BBB",
         "expected": [
-          "A",
-          "A",
-          "A"
+          "-",
+          "-",
+          "-"
         ],
-        "edit": "MINIMAL",
+        "edit": "UNSCORED",
         "state": "INVALID_SUITE",
         "faults": [],
-        "author": "0xed432f2e19860799cbf4ce59569f57a6d04fcb2e"
+        "author": "0xafc9be8b49a29eb8411c34410a329923b4277339"
       }
     },
     {
       "id": 4,
       "state": {
-        "build": "light-switch",
+        "build": "browser-check",
         "inputs": {
-          "A": "Turn light on",
-          "B": "Turn light off",
-          "seed": "Switch on the kitchen light",
-          "rewrite": "Please illuminate the kitchen",
-          "flip": "Switch off the kitchen light"
+          "A": "Cancel a booking",
+          "B": "Confirm a booking",
+          "seed": "Cancel my train booking.",
+          "rewrite": "Please call off my train reservation.",
+          "flip": "Confirm my train booking."
         },
-        "observed": "AAB",
+        "observed": "ABB",
         "expected": [
           "A",
           "A",
           "B"
         ],
         "edit": "MINIMAL",
-        "state": "PASS",
-        "faults": [],
-        "author": "0x398f801d6b561e7dead073635ea67f224bb5ded0"
+        "state": "REGRESSION",
+        "faults": [
+          1
+        ],
+        "author": "0x9481d69f57dd7d01f5cd677c04c47d852e148d82"
       }
     }
   ],
-  "address": "0xEF21431c4781c100b43B6e7596a70A831DD23BB5",
-  "browserHash": "0x6e8dd7f26e5fc832a9fa24fbdf2e67c5c2758915c25aa363fc6585d7c3379aa0",
+  "address": "0xd1201edc573415D698488186800743BDA4480475",
   "failures": [
     {
       "method": "probe",
@@ -226,90 +227,67 @@
         "Confirm my train booking.",
         "AAB"
       ],
-      "actor": "0x7F7BD6f4920F1918B704929c56b3b37Dd29d0CF3",
-      "hash": "0xec96e037a45e0e91eac7fb5e278c74b050d0c9b3d27c14413a49cbf47629a4a3",
+      "actor": "0xafc9be8B49A29Eb8411c34410a329923B4277339",
+      "hash": "0x1d8ae77a19c108271385a750061cfb5c239aa94d92bde0e192753e6d48504a47",
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_ERROR",
       "result": 2,
       "votes": {
-        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "disagree",
-        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "disagree",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "disagree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "disagree",
         "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "disagree"
-      }
-    },
-    {
-      "method": "probe",
-      "args": [
-        "router-v3",
-        "Cancel a booking",
-        "Confirm a booking",
-        "Cancel my train booking.",
-        "Please call off my train reservation.",
-        "Confirm my train booking.",
-        "AAA"
-      ],
-      "actor": "0xF3eb98E505707860001Bbfe19086fe96ec992e1F",
-      "hash": "0xbc59a1ea532510954fa0ea32800854d899d7fdefed581a82199c669aa3ad311c",
-      "status": "FINALIZED",
-      "execution": "FINISHED_WITH_ERROR",
-      "result": 2,
-      "votes": {
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "disagree",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
-        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "disagree",
-        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "disagree"
       }
     },
     {
-      "method": "probe",
-      "args": [
-        "router-v6",
-        "Cancel a booking",
-        "Confirm a booking",
-        "Cancel my train booking.",
-        "Please call off my train reservation.",
-        "Confirm my train booking.",
-        "ABA"
-      ],
-      "actor": "0x4E5D744f980485dc4B97a3BBa3875c1B1D5D6d63",
-      "hash": "0x4ff81ff131e52ebe9624bf7e0544847cfc76a5b54800f84cd78b1237b6ec7fb9",
+      "hash": "0x6f7067168fe64bb68a3357bc51334609206a97d6036d82b5b151334db7a896b5",
+      "actor": "0xbBC8a6725B72B5dA327e5F651EB20280dDF967df",
+      "result": 2,
       "status": "FINALIZED",
       "execution": "FINISHED_WITH_RETURN",
-      "result": 2,
       "votes": {
         "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
         "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
-        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "disagree",
-        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "disagree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "disagree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "disagree",
         "0xee46B9Dc4c860149B1d140840284e5374854e746": "disagree"
-      }
-    },
-    {
+      },
       "method": "probe",
       "args": [
-        "router-v4",
+        "light-switch",
+        "Turn light on",
+        "Turn light off",
+        "Switch on the kitchen light",
+        "Please illuminate the kitchen",
+        "Switch off the kitchen light",
+        "AAB"
+      ]
+    },
+    {
+      "hash": "0xd957c0803ddff15c76471069ca0e32d06005c4935481396c098781d5035deec9",
+      "actor": "0x1F8103859Da37bc024d7c98BAB4653793A47A72D",
+      "result": 2,
+      "status": "FINALIZED",
+      "execution": "FINISHED_WITH_ERROR",
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "disagree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "disagree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "disagree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "disagree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "disagree"
+      },
+      "method": "probe",
+      "args": [
+        "rail-browser",
         "Cancel a booking",
         "Confirm a booking",
         "Cancel my train booking.",
         "Please call off my train reservation.",
-        "Confirm my hotel booking in Rome.",
-        "BBA"
-      ],
-      "actor": "0xF7daf3CFdf20b0d79DB2FD15F7d3cc715b2F5828",
-      "hash": "0x14daceeada42132004c050fa1832576d227d396f41757e1a3aca479a34461672",
-      "status": "FINALIZED",
-      "execution": "FINISHED_WITH_ERROR",
-      "result": 2,
-      "votes": {
-        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "disagree",
-        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "disagree",
-        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
-        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
-        "0xee46B9Dc4c860149B1d140840284e5374854e746": "disagree"
-      }
+        "Confirm my train booking.",
+        "AAB"
+      ]
     }
-  ]
+  ],
+  "browserHash": "0xd275d55f437f12b59b79b5a61413f57ed039e4cbc778da3a7109cb88eeeca126"
 }

@@ -1,3 +1,4 @@
+import { legacy, version } from "./chain.js";
 import { read, send, start, $, esc, report, cache, short } from "./chain.js";
 import examples from "./examples.json";
 const labels = [
@@ -77,7 +78,7 @@ function render(r) {
       ? r.faults.length + (r.faults.length === 1 ? " mismatch" : " mismatches")
       : "Excluded from scoring") +
     " · " +
-    esc(r.edit) +
+    (valid ? esc(r.edit) : "Unscored") +
     ' edit</p><div class="plot"><svg viewBox="0 0 500 220" fill="white" font-family="monospace" font-size="16" aria-label="Observed intent routing">' +
     plot +
     '<text x="467" y="61">A</text><text x="467" y="169">B</text></svg></div><p>A &nbsp; ' +
@@ -103,6 +104,21 @@ function render(r) {
       ? '<button id="export">↓ Export fixture</button>'
       : "<p>Keep the rewrite on the original route and reverse just one action in the third sample.</p>") +
     ' <button id="load">Edit copy</button>';
+  if (!legacy) {
+    const note = document.createElement("details");
+    const summary = document.createElement("summary");
+    summary.textContent = "What did validators agree on?";
+    note.append(summary);
+    const detail = document.createElement("p");
+    detail.textContent = valid
+      ? "All three expected routes and the minimal edit must agree. Reported predictions stay outside the validator prompt."
+      : r.state === "REVIEW"
+        ? "Uncertain interpretation. Edit the wording and try again. No reference labels were issued."
+        : "Validators rejected this suite. They may disagree about why. No reference labels were issued.";
+    note.append(detail);
+    $("#record").append(note);
+  }
+  if (legacy) $("#load").hidden = true;
   $("#load").onclick = () => {
     const d = r.inputs;
     [r.build, d.A, d.B, d.seed, d.rewrite, d.flip, r.observed].forEach(
@@ -129,12 +145,11 @@ function render(r) {
     };
 }
 
-
 let id = Number(new URLSearchParams(location.search).get("id")) || 1,
   seq = 0;
 function show(n, count, row, fresh) {
   id = n;
-  history.replaceState(null, "", "?id=" + n);
+  history.replaceState(null, "", "?v=" + version + "&id=" + n);
   $("#fresh").textContent = fresh
     ? "Finalized read"
     : "Saved snapshot · reconnect for updates";

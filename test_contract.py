@@ -82,3 +82,17 @@ class Behavior(unittest.TestCase):
     def test_bad_route(self):
         with self.assertRaises(ValueError):
             self.app.probe("v1", "a", "b", "x", "y", "z", "ABC")
+
+    def test_invalid_reasons_converge(self):
+        values = iter([dict(seed="A", rewrite="B", flip="B", edit="MINIMAL"),
+                       dict(seed="A", rewrite="A", flip="B", edit="BROAD")])
+        host.gl.nondet.exec_prompt = lambda *args, **kwargs: next(values)
+        self.app.probe("v", "a", "b", "x", "y", "z", "AAB")
+        self.assertEqual(self.record()["state"], "INVALID_SUITE")
+        self.assertEqual(self.record()["expected"], ["-"] * 3)
+
+    def test_valid_and_review_boundaries(self):
+        a = c.admissible
+        self.assertNotEqual(a(["A","A","B","MINIMAL"]), a(["B","B","A","MINIMAL"]))
+        self.assertNotEqual(a(["A","A","B","UNKNOWN"]), a(["B","B","A","BROAD"]))
+        self.assertNotEqual(a(["A","A","B","MINIMAL"]), a(["A","A","B","BROAD"]))
