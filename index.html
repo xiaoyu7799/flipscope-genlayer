@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>FlipScope</title
+  ><link rel="stylesheet" href="./style.css" />
+  <body>
+    <header>
+      <b>◩ FlipScope</b><span>INTENT LAB / 01</span
+      ><button id="wallet">Choose signer</button>
+    </header>
+    <main>
+      <section>
+        <small>01 &nbsp; / &nbsp; INPUT</small>
+        <h2>Probe builder</h2>
+        <form id="probe"></form>
+      </section>
+      <article>
+        <nav>
+          <small>02 &nbsp; / &nbsp; CONSENSUS</small
+          ><select id="history" aria-label="Select record"></select
+          ><button id="link">Copy link</button>
+        </nav>
+        <div id="record"></div>
+      </article>
+    </main>
+    <div id="tx" role="status" hidden>
+      <span id="notice"></span> <a id="hash" target="_blank" hidden></a
+      ><button id="resume" hidden>Resume</button><button id="dismiss">×</button>
+    </div>
+    <footer>
+      GenLayer Studionet · <a id="contract" target="_blank"></a>
+      <span id="fresh"></span> <button id="refresh">Refresh ↻</button>
+    </footer>
+    <dialog id="access">
+      <button class="close" onclick="this.parentNode.close()">×</button>
+      <h2>Signing account</h2>
+      <button id="injected">Browser wallet ↗</button
+      ><button id="guest">Temporary test key</button>
+      <p>Public data · session keys disappear on reload. Use only test GEN.</p>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
